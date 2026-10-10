@@ -67,7 +67,7 @@ Hariç (bilinçli; Kerem 2026-10-08):
 - Çözüm açıklaması, Türkçe çeviri, zorluk seviyesi (kaynakta yok).
 - Oyunlaştırma (rozet, XP, seri, günlük hedef). İlerleme yalnız doğru/yanlış ve yanlışlarım.
 - 2011-2022 sınavlarını da "deneme" olarak sunmak (sonraki tur adayı; veri modeli buna izin verir).
-- Eduitalya iOS uygulamasına IMAT (API uygulama okuyabilsin diye SAT'la aynı kalıpta tutulur, ama o depoda iş açılmaz).
+- Eduitalya iOS uygulamasına IMAT (API uygulama okuyabilsin diye SAT'la aynı kalıpta tutulur, ama o depoda iş açılmaz). Güncelleme 2026-10-10: Eduitalya oturumu IMAT'ı kapsama aldı; arka uç sözleşmesi STATUS #104.
 - SAT modülünde herhangi bir değişiklik.
 
 ## Seçilen Yaklaşım
@@ -250,7 +250,7 @@ API sözleşmesi (`app/api/imat/questions/route.ts`, yalnız GET):
 
 - **Teslim 1 — Deneme sınavları:** şema + site (iki sekme; konu pratiği sekmesi banka boşken "yakında" gösterir) + 2023-2025 (180 soru) kapılardan geçip karantinada; site yayını; açma. Kerem kapıları: pilot, ekleme, yayın, açma.
 - **Teslim 2 — Konu pratiği bankası:** anahtar indirme onayı → 2011-2022 yıl yıl dalgalar (çıkarma, sınıflama, kapılar) → karantinada ekleme → yıl bazında açma. Her dalga DEVAM.md'de.
-- Sonrası (kapsam dışı, aday): çözüm açıklamaları, eski sınavların deneme olarak sunulması, Eduitalya uygulamasına IMAT, oyunlaştırma.
+- Sonrası (kapsam dışı, aday): çözüm açıklamaları, eski sınavların deneme olarak sunulması, Eduitalya uygulamasına IMAT (2026-10-10'dan itibaren planlanıyor, STATUS #104), oyunlaştırma.
 
 ## Uygulama Notu
 
