@@ -1,6 +1,6 @@
 # ItalyPath SEO Audit ve Devir Notu
 
-> Son belge güncellemesi: 1 Ekim 2026  
+> Son belge güncellemesi: 25 Aralık 2026  
 > Bulguların ana doğrulama tarihi: 28 Ağustos 2026  
 > İncelenen site: `https://italypath.app`  
 > Kapsam: Google Search Console, canlı teknik kontroller, sitemap/robots, indekslenebilirlik, temel on-page SEO, yapılandırılmış veri ve PageSpeed Insights  
@@ -1011,7 +1011,7 @@ Gerekçe: Google siteye kendiliğinden dönmüyor (§21.2); "dizine eklenmesini 
 | 1 | Okul id 3, 4, 1, 10, 15, 7, 5, 8, 14, 18 (Bologna … Trento) | 468 | ✅ 21 Eylül |
 | 2 | id 6, 9, 11, 25, 20, 2, 13, 16, 63 (+17 Gün 3'e kaydı) | 223 | ✅ 25 Eylül (9/10; 10. istekte "kota aşıldı", günlük kota fiilen ~9-10) |
 | 3 | id 17 (Messina, Gün 2'den), 19, 21, 12, 29, 23, 22, 33, 28, 26 (+32 Gün 4'e kayar) | 150 | ✅ 1 Ekim |
-| 4 | id 32 (Tuscia, Gün 3'ten), 57, 51, 27, 24, 42, 37, 44, 64, 61 (+41 Gün 5'e kayar) | 71 | bekliyor |
+| 4 | id 32 (Tuscia, Gün 3'ten), 57, 51, 27, 24, 42, 37, 44, 64, 61 (+41 Gün 5'e kayar) | 71 | ✅ 12 Ekim |
 | 5 | id 41 (UniCamillus, Gün 4'ten), 47, 52, 31, 40, 54, 35, 43, 55, 46 (+53 Gün 6'ya kayar) | 22 | bekliyor |
 | 6 | id 53 (Cagliari, Gün 5'ten), 48, 56, 59, 50, 30, 38 + `/`, `/cities`, `/communities`, `/on-gorusme` (11 adres; kota dolarsa sonuncusu ertesi gün) | 7 | bekliyor |
 
@@ -1147,3 +1147,98 @@ Durum: UYGULANDI (27.1 ajan ölçümü, 27.2 Kerem'in GSC ekranları; Sayfalar r
 2. Kerem: site haritasını yeniden gönder (Google 992'yi görsün). **Yapıldı: 1 Ekim 2026** (Kerem teyidi); okunan sayı sonraki turda doğrulanacak.
 3. Sonraki tur: Sayfalar raporunun "Son güncelleme" tarihi 21.09'dan ileri gittiğinde (tahmini 8 Ekim civarı) aynı dört ekran. Ölçüt: dizinde > 35, `noindex` < 847, keşfedildi < 246, 404 satırının belirmesi.
 4. Karar bekleyen: program sayfası üretim hacminin kaynağı (STATUS #97); küçük temizlikler (STATUS #96).
+
+## 28. Search Console kontrolü, 3. tur — 12 Ekim 2026
+
+Durum: UYGULANDI (Kerem'in ekranları; rapor verisi 9 Ekim). §27.4/3 koşulu sağlandı: Sayfalar raporunun "Son güncelleme" tarihi 21.09 → 09.10.2026. Bu turda ajan ölçümü yapılmadı (canlıya istek yok).
+
+### 28.1 Sayılar
+
+| Gösterge | 16 Eylül (§21) | 21 Eylül verisi (§25) | **9 Ekim verisi** | Fark (21 Eyl → 9 Eki) |
+|---|---:|---:|---:|---|
+| Dizine eklenen | 22 | 35 | **53** | +18 |
+| Dizine eklenmedi | 1.090 | ~1.100 | 1.080 (5 neden) | −20 |
+| `noindex` ile hariç | 854 | 847 | **837**, doğrulama "Başladı" (22 Tem) | −10; örneklerin son taraması hâlâ 19 Tem 2026 |
+| Keşfedildi, dizine eklenmedi | 225 | 246 | **235**, doğrulama "Başladı" (23 Eyl) | −11 |
+| Tarandı, dizine eklenmedi | 1 | 2 | 2 | — |
+| Robots engeli / Yönlendirmeli | 3 / 3 | 3 / 3 | 3 / 3 | kasıtlı |
+| Yeniden yönlendirme hatası | 3 | 0 (Başarılı) | 0 (Başarılı) | — |
+| Bulunamadı (404) satırı | — | yok | **yok** | silinen 87 URL (8 okul + 67 + 12 program) henüz yeniden taranmadı |
+| Site haritası, keşfedilen | 1.078 | 1.004 | **992** | 1 Ekim yeniden gönderimi okundu, canlıyla aynı |
+| Performans 28 gün: tık / gösterim / TO / konum | 7 / 646 / %1,1 / 8,4 | 10 / 984 / %1 / 9,5 (1 Ekim) | **26 / 905 / %2,9 / 16,5** | tık ×2,6; gösterim −8 %; konum kötüleşti |
+
+Performans grafiği (12 Eylül – 9 Ekim): gösterim 14-15 Eylül'de ~100/gün ile zirve, Ekim'de ~20-40/gün; tıklama Ekim'de arttı (30 Eylül 3, 6-7 Ekim 4'er). Ortalama konumun 16,5'e gerilemesi düşük konumlu program sayfası gösterimlerinin ortalamayı aşağı çekmesidir; bu hacimde tek başına sinyal değildir.
+
+### 28.2 Yorum
+
+- **Yön doğru, hız düşük:** dizindeki sayfa 3,5 haftada 22 → 53. "Keşfedildi" kovası küçülürken "dizinde" büyüyor, yani beklenen akış (keşfedildi → tarandı → dizinde) işliyor. `noindex` kovası günde ~1 sayfa eriyor; Google eski adreslere (son tarama 19 Temmuz) dönmekte hâlâ isteksiz.
+- **Dizin isteği turu etkisi:** 21 Eylül – 12 Ekim arasında 39 okul sayfası için istek gönderildi; dizindeki +18'in bu sayfalardan mı yoksa programlardan mı geldiği "Dizine eklenen sayfalarla ilgili verileri göster" listesiyle teyit edilmeli (sonraki tur).
+- **Silinen adresler:** 404 satırı hâlâ yok → Google 87 silinmiş URL'nin hiçbirine uğramamış; eski kovalarda sayılmaya devam ediyorlar. Aksiyon yok (yönlendirme veya URL kaldırma aracı önerilmez; zamanla 404'e geçerler).
+- **Tıklama artışı** ticari açıdan en anlamlı sinyal: 28 günde 10 → 26, TO %1 → %2,9. Gösterim düşüşü mid-Eylül zirvesinin (düşük konumlu program gösterimleri) sönmesinden.
+- Teknik tarafta yapılacak büyük iş kalmadı (hız 219 ms, sitemap taze, şema geçerli). Bundan sonraki kaldıraçlar içerik/anahtar kelime (STATUS #13) ve dış sinyal (STATUS #15); ikisi de Kerem kararı.
+
+### 28.3 Aksiyonlar
+
+1. Kerem: dizin isteği turu Gün 5-6 (§24.3; Gün 1-4 bitti, 39 okul).
+2. Sonraki tur ~26 Ekim (2 hafta): aynı ekranlar + "Dizine eklenen sayfalarla ilgili verileri göster" listesi (istek gönderilen okul sayfaları dizinde mi?) + Tarama istatistikleri (Googlebot istek/gün eğilimi).
+3. Ölçütler: dizinde > 53, keşfedildi < 235, `noindex` < 837, 404 satırının belirmesi, 28 gün tık ≥ 26.
+4. Karar bekleyen (değişmedi): STATUS #13 anahtar kelime/şehir sayfası, #15 dış sinyal, #96 küçük temizlikler, #97 bot kaynağı.
+
+## 29. Ara verme sonrası kontrol, 4. tur — 25 Aralık 2026
+
+Durum: UYGULANDI (29.1-29.3 ajan ölçümü; 29.4 Kerem'in GSC ekranları). Son tur 12 Ekim'deydi (§28). Bu arada 0 commit/deploy (son yayın 10 Ekim, f1c7cb4), veritabanında 0 içerik değişikliği (son kabul dosyası güncellemesi 29 Eylül). Kod değişikliği yapılmadı.
+
+### 29.1 Teknik durum: sağlıklı
+
+| Kontrol | Sonuç |
+|---|---|
+| Canlı veri | 56 okul / 929 program / 929 kabul dosyası (12 Ekim ile aynı) |
+| `sitemap.xml` | 992 URL; `lastmod` 26-29 Eylül, `/isee` 19 Eylül, `/communities` yok |
+| 8 sayfa örneği (`/`, `/universities`, okul 3, bir program, burs, ISEE, şehirler, topluluklar) | Hepsi 200, tek H1, doğru canonical, `noindex` yok, JSON-LD sağlam |
+| Silinen okul (`/universities/36`) | 404 |
+| `robots.txt` | Beklenen; `/imat` ve `/sat` kapalı |
+| Okul fotoğrafları | 33 farklı görselin 33'ü kaynağında 200 |
+| `npm run check:offline` | 45/45 (Node 24.13.0) |
+| Google Search Status Dashboard | Tarama/dizin olayı yok. Sıralama: 10 Kasım çekirdek (13 gün), 24 Kasım çekirdek (23 gün), 8 Aralık spam, 16 Aralık'ta başlayan çekirdek güncelleme sürüyor görünüyor. 12 Ekim ile yapılacak performans kıyası bu gürültüyü içerir |
+
+### 29.2 Bulgular
+
+1. **Başvuru tarihleri bayatladı (en önemli bulgu; STATUS #4).** AB dışı aday başvuru metnindeki tüm tarihler 25 Aralık 2026'dan eski olan program: **731 / 929 (%79)**. İleri tarih içeren 149 (23 okul), okunabilir tam tarih içermeyen 49. Tamamı geçmiş okullara örnek: Padova 71/71, Trento 33/33, Cenova 24/24, Bologna 89/95. Yöntem: metinden dört tarih biçimi (ISO, "2 May 2026", "May 6, 2026", "28/04/2026") regex ile çekildi, en geç tarih bugünle kıyaslandı; 8 rastgele örnek elle doğrulandı. Sınır: sonuç/kayıt tarihleri de sayılır, bu yüzden gerçek oran biraz daha yüksek olabilir; okulun 2027/28 tarihini henüz yayımlamamış olması ayrı konudur, tek tek bakılmadı.
+2. **Görünüm hatası, 1024-1180 px (STATUS #105).** `UniversityPortraitMasthead` ve `ProgramPortraitHeader` fotoğraf kutusunda `aspect-[16/11]` + `min-h-64` + `lg:items-stretch` birlikte: yanındaki kart uzayınca kutu genişleyip kartın üstüne biniyor. Ölçüm: okul 8'de 1024 px'te başlığın 118 px'i, 1180 px'te 38 px'i kapalı; okul 4'te 1024 px'te 31 px; örnek program sayfasında 1024 px'te kart 19 px örtülüyor, başlık açık. 1280 ve 1440 px'te sorun yok. Telefonda (375-390 px) kutu 372 px'e sabitlenip sağ kenar boşluğunu taşıyor.
+3. **Program sayfası yol satırı kenara yapışık (STATUS #105).** `DetailBreadcrumb` `DepartmentDetailClient` içinde kenar boşluğu olan kapsayıcının dışında: 929 program sayfasında `left = 0`. Okul sayfasında doğru. Aynı kartta okul adı ile şehir arasında boşluk yok.
+4. **Program sayfası üretimi (STATUS #97).** Son 24 saat: 3.104 tek-program çekimi, 929 programın tamamı, program başına ort. 3,3. Üç dalga halinde (UTC 08-09, 20-21, 02-03), her dalga ~800-900 programı 1-2 saatte geziyor: siteyi günde üç kez baştan sona gezen bir tarayıcı deseni. Kim olduğu buradan görülmüyor (loglarda yalnız Vercel IP'leri var); Google olduğu varsayılmaz. **Eğilim düzeltmesi:** §27.1'deki 523 (1 Ekim) düşük bir günmüş; haftalık kullanım raporlarında 28 Eylül 1.608, 12 Ekim 1.875. Doğru kıyas 12 Ekim'e göre yaklaşık +%65. Egress ~10 MB/gün, risk yok (`tmp/usage/2026-12-25.md`).
+
+### 29.3 Yanlış alarm
+
+Bir program sayfasının ekran görüntüsünde fotoğraf alanı boş göründü; dosya yüklüydü ve kaydırınca çizildi. Tarayıcı panelinin çizim kusuru, site hatası değil.
+
+### 29.4 Search Console ekranları (Kerem, 25 Aralık; Performans verisi 23 Aralık'a kadar)
+
+| Gösterge | 16 Eylül | 12 Ekim turu | **25 Aralık turu** |
+|---|---:|---:|---:|
+| Dizine eklenen | 22 | 53 | **112** |
+| Dizine eklenmedi | 1.090 | 1.080 | 1.062 (7 neden) |
+| `noindex` ile hariç | 854 | 837 | **518**, doğrulama **Başarılı** |
+| Keşfedildi, dizine eklenmedi | 225 | 235 | **412**, doğrulama **Başarılı** |
+| Tarandı, dizine eklenmedi | 1 | 2 | **83** |
+| Doğru standart etikete sahip alternatif sayfa | — | — | **32** (yeni) |
+| Bulunamadı (404) | — | — | **7** (yeni) |
+| Robots engeli / Yönlendirmeli | 3 / 3 | 3 / 3 | 7 / 3 |
+| Performans 28 gün: tık / gösterim / TO / konum | 7 / 646 / %1,1 / 8,4 | 26 / 905 / %2,9 / 16,5 | **38 / 2,3 B / %1,6 / 12** |
+| Performans 3 ay | — | — | 108 / 4,32 B / %2,5 / 14,9 |
+
+Günlük gösterim Eylül sonunda ~10-20 iken Kasım ortasından beri düzenli artıyor; 23 Aralık ~165 (üç ayın en yükseği). Çekirdek güncellemelerin (29.1) ardından düşüş izi yok. Tarama istatistikleri ekranı alınamadı (Search Console dondu); aşağıdaki çıkarım nedeniyle gerekmedi.
+
+### 29.5 Yorum
+
+- **Takılma çözüldü.** `noindex` doğrulaması 22 Temmuz'dan beri "Başladı" durumundaydı, "Başarılı" oldu; kova 319 azaldı. Dizindeki sayfa 2,5 ayda iki katına çıktı. Kalan 518'in erimesi yeniden taramaya bağlı.
+- **Yeni izlenecek sinyal: "Tarandı, dizine eklenmedi" 2 → 83.** Google bu sayfaları gördü ve şimdilik almadı. Nedeni bu ekrandan bilinmez; URL listesi gerekiyor. Aday nedenler (kanıtlanmadı): eski başvuru tarihleri (29.2/1), birbirine benzeyen program sayfaları, düşük alan adı otoritesi.
+- **Günde üç kez gezen tarayıcı Google değil (29.2/4).** Google 412 sayfayı hiç taramadığını, 518'ini eski haliyle bildiğini söylüyor; 929 programın tamamını her gün gezen bir tarayıcıyla bağdaşmaz.
+- **32 alternatif sayfa büyük olasılıkla parametreli adresler (GSC örnek listesi görülmedi, kanıtlanmadı).** Doğrulanan: `/universities` HTML'inde 56 okulun 168 linkinin tamamı `/universities/N?from=list`, temiz okul linki 0; `/cities?city=…` ve `/scholarships?region=…` linkleri de var; hepsi 200 döner ve canonical'ı temiz adrese verir. Doğrulanmayan: 32'nin hangileri olduğu ve düzeltmenin etkisi. Etki muhtemelen sınırlı: temiz adresler sitemap'te (56/56) ve program sayfalarında (parametreli link 0) zaten var, canonical sinyali birleştirir. Geçmiş: `?from=list` Mayıs tasarımından beri var (`docs/superpowers/plans/2026-05-12-universities-field-guide-redesign.md`), 16 Eylül'de geri tuşu için not edildi (§20.2) ama aynı gün listenin tüm okulları Google için HTML'e koyması (§21.3/3) sırasında SEO etkisi değerlendirilmedi; 1 ve 12 Ekim turlarında da kaçtı. GSC satırı 12 Ekim'de yoktu → STATUS #106.
+- 404 kovası (7) silinen sayfaların yeniden taranmaya başladığını gösterir; beklenen.
+
+### 29.6 Aksiyonlar
+
+1. Kerem kararı bekliyor: başvuru tarihi tazeleme turu (STATUS #4); görünüm düzeltmeleri (#105).
+2. Yeni aday: liste linklerini temiz adrese çevirme (#106), #105 ile aynı yayında.
+3. Sonraki tur ~Ocak sonu: "Tarandı, dizine eklenmedi" örnek URL listesi; ölçüt dizinde > 112, tarandı-eklenmedi < 83, 28 gün gösterim ≥ 2,3 B.

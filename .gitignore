@@ -75,6 +75,12 @@ output/admission-link-fields-fix-*
 # City-guide research working results
 city-content-research/results/
 
+# Yerel arastirma klasorleri (Kerem karari, 2026-12-25): depo herkese acik, birinde katalog
+# kopyasi (db-snapshot) var. Yalniz bu bilgisayarda dururlar; silmeden once Kerem'e sor.
+/burs-8-bolge-2026-27-research/
+/dosyasiz-108-program-research/
+/yildizli-8-okul-dogrulama-research/
+
 # Agent skill packs (npx skills) - calisma dizini artifaktlari, commit edilmez
 .agents/
 skills-lock.json
